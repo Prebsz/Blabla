@@ -1,0 +1,33 @@
+import Layout from '../components/Layout';
+
+export default function Priser() {
+  return (
+    <Layout>
+      <section className="px-4 py-20 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-5xl">
+          <p className="font-bold text-emerald-300">Priser</p>
+          <h1 className="mt-3 text-5xl font-black text-white">Enkel modell for kunde og elektriker</h1>
+          <div className="mt-10 grid gap-5 md:grid-cols-3">
+            <div className="rounded-3xl border border-white/10 bg-white/[0.06] p-6">
+              <h2 className="text-2xl font-black">Gratis AI</h2>
+              <p className="mt-4 text-4xl font-black text-emerald-300">0 kr</p>
+              <p className="mt-4 text-slate-300">Beskriv problemet og få første vurdering av Elråd AI.</p>
+            </div>
+            <div className="rounded-3xl border border-emerald-400/30 bg-emerald-400/10 p-6">
+              <h2 className="text-2xl font-black">Telefonsupport</h2>
+              <p className="mt-4 text-4xl font-black text-emerald-300">150 kr</p>
+              <p className="mt-1 text-sm text-slate-400">inkl. mva.</p>
+              <p className="mt-4 text-slate-300">10 minutter med elektroinstallatør hvis AI ikke løser saken.</p>
+            </div>
+            <div className="rounded-3xl border border-white/10 bg-white/[0.06] p-6">
+              <h2 className="text-2xl font-black">Lead til elektriker</h2>
+              <p className="mt-4 text-4xl font-black text-emerald-300">300 kr</p>
+              <p className="mt-1 text-sm text-slate-400">eks. mva.</p>
+              <p className="mt-4 text-slate-300">Elektriker betaler for en ferdig kvalifisert sak med AI-rapport og kundeinformasjon.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </Layout>
+  );
+}

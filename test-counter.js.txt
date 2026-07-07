@@ -1,0 +1,32 @@
+import Link from 'next/link';
+import Layout from '../components/Layout';
+
+export default function Om() {
+  return (
+    <Layout>
+      <section className="px-4 py-20 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-4xl">
+          <p className="font-bold text-emerald-300">Om Elråd</p>
+          <h1 className="mt-3 text-5xl font-black text-white">Fra elektrisk problem til trygg løsning</h1>
+          <p className="mt-6 text-lg leading-8 text-slate-300">
+            Elråd er en digital inngang til elektrikertjenester. Kunden starter med gratis AI-rådgivning, kan gå videre til telefonsupport med elektroinstallatør og til slutt få et uforpliktende tilbud fra lokal elektriker ved behov.
+          </p>
+          <div className="mt-10 rounded-[2rem] border border-white/10 bg-white/[0.06] p-8">
+            <h2 className="text-2xl font-black text-white">Faglig grunnlag</h2>
+            <p className="mt-4 leading-8 text-slate-300">
+              Elråd er utviklet av Preben Nygård, autorisert elektroinstallatør med bred erfaring innen feilsøking, installasjon og elkontroll.
+            </p>
+            <ul className="mt-6 grid gap-3 text-slate-200 sm:grid-cols-3">
+              <li className="rounded-2xl bg-white/5 p-4">Elektroinstallatør</li>
+              <li className="rounded-2xl bg-white/5 p-4">Elektriker gruppe L</li>
+              <li className="rounded-2xl bg-white/5 p-4">NEK 405-2-3 kontrollør</li>
+            </ul>
+          </div>
+          <Link href="/#start" className="mt-8 inline-block rounded-full bg-emerald-400 px-7 py-4 font-black text-slate-950 hover:bg-emerald-300">
+            Start gratis
+          </Link>
+        </div>
+      </section>
+    </Layout>
+  );
+}
